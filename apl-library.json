@@ -1,0 +1,20 @@
+{
+  "name": "fast_bss_eval",
+  "package": "fast_bss_eval",
+  "version": "1.0.0",
+  "title": "مكتبة fast_bss_eval — مكتبة fast_bss_eval للغة APL للغة APL",
+  "description": "مكتبة fast_bss_eval للغة APL. كلمات عربية للغة APL تلف حزمة fast_bss_eval.",
+  "entry": "fast_bss_eval_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fast_bss_eval"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fast_bss_eval"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fast_bss_eval"
+}
